@@ -1,4 +1,3 @@
-// Definição da classe Carro
 class Carro {
     String marca;
     String modelo;
